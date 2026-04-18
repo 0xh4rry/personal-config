@@ -1,0 +1,23 @@
+{
+    "chat.viewSessions.orientation": "stacked",
+    "claudeCode.preferredLocation": "panel",
+    "workbench.navigationControl.enabled": false,
+    "window.commandCenter": false,
+    "workbench.layoutControl.enabled": false,
+    "claudeCode.selectedModel": "opus[1m]",
+    "editor.fontLigatures": true,
+    "editor.fontFamily": "DM Mono",
+    "editor.lineHeight": 1.9,
+    "terminal.integrated.fontFamily": "DM Mono, FiraMono Nerd Font Mono",
+    "terminal.integrated.lineHeight": 1.5,
+    "workbench.colorTheme": "Light Modern",
+    "workbench.iconTheme": "ayu",
+    "workbench.activityBar.compact": true,
+    "workbench.activityBar.location": "top",
+    "workbench.sideBar.location": "right",
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+    "python.analysis.typeCheckingMode": "standard",
+    "terminal.integrated.initialHint": false,
+    "window.customTitleBarVisibility": "windowed"
+}

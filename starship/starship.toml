@@ -1,0 +1,42 @@
+# Get editor completions based on the config schema
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Inserts a blank line between shell prompts
+add_newline = true
+
+# Replace the '❯' symbol in the prompt with '➜'
+[character] # The name of the module we are configuring is 'character'
+success_symbol = '[➜](bold green)' # The 'success_symbol' segment is being set to '➜' with the color 'bold green'
+error_symbol = "[➜](bold red)"
+
+[username]
+disabled = true
+
+[hostname]
+ssh_only = true
+format = "[ssh:$hostname]($style) in "
+style = "bold yellow"
+
+[cmd_duration]
+min_time = 2000          # only show if command took longer than 2 seconds
+format = 'took [$duration](bold yellow) '
+
+[time]
+disabled = false
+format = '[$time](dimmed white) '
+time_format = '%H:%M'    # 24hr, change to '%I:%M %p' for 12hr
+
+[battery]
+full_symbol = '🔋'
+charging_symbol = '⚡'
+discharging_symbol = '💀'
+
+[[battery.display]]
+threshold = 20           # show battery only when below 20%
+style = 'bold red'
+
+[git_status]
+ahead = "⇡${count}"
+behind = "⇣${count}"
+stashed = "≡"
+conflicted = "🏳"
